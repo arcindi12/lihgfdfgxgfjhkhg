@@ -1,0 +1,312 @@
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+            line-height: 1.6;
+            color: #111113;
+            background-color: #FAF9F6;
+}
+
+
+/* Navbar */
+
+header {
+
+  background: rgba(17, 17, 19, 0.94);
+            backdrop-filter: blur(12px);
+            padding: 15px 50px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+}
+
+
+.navbar {
+
+    display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+}
+
+
+.logo {
+
+     color: #BEF264;
+            font-family: 'Syne', sans-serif;
+            font-size: 24px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+}
+
+.search {
+     display: flex;
+            list-style: none;
+            gap: 25px;
+
+     text-decoration: none;
+            color: #F4F4F5;
+            font-weight: bold;
+            transition: color 0.2s ease;
+}
+
+.nav-menu {
+
+    display: flex;
+            list-style: none;
+            gap: 25px;
+
+}
+
+
+.nav-menu a {
+
+     text-decoration: none;
+            color: #F4F4F5;
+            font-weight: bold;
+            transition: color 0.2s ease;
+
+}
+
+
+/* Hero */
+
+.hero {
+
+    height: 500px;
+    background: linear-gradient(
+        rgba(17, 17, 19, 0.72),
+        rgba(17, 17, 19, 0.85)
+    ),
+    url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo0mpLZmKWER072lMEEzdCAUM9pKKbWLSHLsjhlK4eBg&s");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color:white;
+
+}
+
+
+.hero-content {
+
+    max-width: 700px;
+
+}
+
+
+.hero h1 {
+font-family: 'Syne', sans-serif;
+            font-size: 45px;
+            margin-bottom: 20px;
+            line-height: 1.15;
+            background: linear-gradient(to right, #FFFFFF, #BEF264);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+}
+
+
+.hero p {
+  font-size: 18px;
+            margin-bottom: 25px;
+            color: #E4E4E7;
+}
+
+
+button {
+ background: #BEF264;
+            color: #111113;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 9999px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(190, 242, 100, 0.3);
+            transition: all 0.2s ease;
+}
+
+
+button:hover {
+  background: #D9F99D;
+            transform: translateY(-2px);
+}
+
+
+/* Section */
+
+section {
+
+    padding:60px 80px;
+    text-align:center;
+
+}
+
+
+section h2 {
+font-family: 'Syne', sans-serif;
+            margin-bottom: 20px;
+            font-size: 32px;
+            color: #111113;
+}
+
+
+/* Card */
+
+.card-container {
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:30px;
+    flex-wrap: wrap;
+
+}
+
+.layanan {
+    width: 1000px;
+    min-height: 100px;
+    padding: 25px;
+    background: #111113;
+    box-shadow: 0 15px 35px rgba(17, 17, 19, 0.14);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: center;
+    color: #FFFFFF;
+    transition: transform 0.25s ease;
+
+}
+
+.layanan h3 {
+    font-family: 'Syne', sans-serif;
+    align-self: center;
+    margin-bottom: 15px;
+    color: #BEF264;
+    font-size: 22px;
+}
+
+.card {
+
+    width: 400px;
+    min-height: 500px;
+    padding: 25px;
+    background: #111113;
+    box-shadow: 0 15px 35px rgba(17, 17, 19, 0.14);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: left;
+    color: #FFFFFF;
+    transition: transform 0.25s ease;
+
+}
+
+.card:nth-child(1) {
+            background-image: linear-gradient(to top, rgba(17, 17, 19, 0.94) 30%, rgba(17, 17, 19, 0.15) 100%),
+                              url("https://upload.wikimedia.org/wikipedia/id/8/8e/Laskar_pelangi_sampul.jpg?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=original");
+            background-size: cover;
+            background-position: center;
+}
+
+.card:nth-child(2) {
+    background: linear-gradient(to top, rgba(17, 17, 19, 0.94) 30%, rgba(17, 17, 19, 0.15) 100%),
+    url("https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1249749162i/6688121.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.card h3 {
+    font-family: 'Syne', sans-serif;
+    margin-bottom: 15px;
+    color: #BEF264;
+    font-size: 22px;
+
+}
+
+
+/* Contact */
+
+.contact {
+
+    background: #F4F3EF;
+    border-top: 1px solid rgba(17, 17, 19, 0.06);
+
+}
+
+
+/* Footer */
+
+footer {
+
+    background: #111113;
+    color: #A1A1AA;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+
+
+/* Responsive */
+
+@media(max-width:768px){
+
+
+.navbar {
+
+    flex-direction:column;
+
+}
+
+
+.nav-menu {
+
+    margin-top:15px;
+    flex-direction:column;
+    text-align:center;
+
+}
+
+
+.card-container {
+
+    flex-direction:column;
+    align-items:center;
+
+}
+
+
+.hero h1 {
+
+    font-size:32px;
+
+}
+
+
+section {
+
+    padding:40px 20px;
+
+}
+
+
+}

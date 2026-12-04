@@ -1,0 +1,42 @@
+body {
+    background-color: #111113;
+  display: flex;
+  justify-content: center; /* Memposisikan ke tengah secara horizontal */
+  align-items: center;     /* Memposisikan ke tengah secara vertikal */
+  min-height: 100vh;       /* Memastikan tinggi layar penuh */
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+form {
+    background-color: #BEF264;
+  display: flex;
+  flex-direction: column;
+  width: 350px;            /* Memperlebar ukuran form */
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #BEF264(0, 0, 0, 0.1); /* Opsional: menambah bayangan kotak */
+}
+
+label {
+  font-size: 18px;         /* Memperbesar teks label */
+  margin-bottom: 8px;
+}
+
+input {
+  padding: 12px;           /* Memperbesar kotak input */
+  font-size: 16px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 14px;           /* Memperbesar tombol */
+  font-size: 18px;
+  font-weight: bold;
+  background-color: #b5cc33; /* Menyesuaikan warna tombol di layar */
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
